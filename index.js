@@ -5,7 +5,7 @@
 
   function getRepoRequestHeader() {
     const repoToken1 = "" //removed
-    const repoToken2 = " //removed
+    const repoToken2 = "" //removed
     
     return new Headers({
             authorization: `token ${repoToken1}_${repoToken2}`,
